@@ -77,3 +77,5 @@ footer{background:#f4f5f7;padding:28px 0 100px}footer .n p{margin:0 0 10px}foote
 
 /* ファーム名の一覧 */
 .fm{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.fm li{display:grid;place-items:center;text-align:center;min-height:58px;padding:8px 6px;background:var(--pale);border-radius:6px;font-weight:700;font-size:14px;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}@media(min-width:600px){.fm{grid-template-columns:repeat(3,1fr)}}
+/* 記事への導線 */
+.al{list-style:none;margin:0 0 26px;padding:0;border-top:1px solid var(--line)}.al li{border-bottom:1px solid var(--line)}.al a{display:block;position:relative;padding:13px 30px 13px 2px;color:var(--sub);font-size:15px;line-height:1.6;text-decoration:none}.al a b{display:block;color:var(--ink,#1c2430);font-size:17px}.al a:after{content:"";position:absolute;right:8px;top:50%;width:8px;height:8px;margin-top:-5px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}.al a:hover b,.al a:focus-visible b{text-decoration:underline}@media(min-width:700px){.al{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}

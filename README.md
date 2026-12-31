@@ -1,6 +1,6 @@
-# コンサル転職比較ナビ
+# CONSULT CAREER NOTE
 
-MyVision・AXIS Agent・ASSIGNの比較と、コンサル転職に関する7本の記事を掲載する静的サイトです。
+MyVision・AXIS Agent・ASSIGNの比較と、コンサル転職・ITコンサル転職の記事を掲載する静的サイトです。
 
 ## Cloudflare Workersで公開
 
@@ -18,17 +18,13 @@ Pagesを新規に使う場合は、PagesプロジェクトでFramework=None、Bu
 
 比較ページ下部（`/#career-guide`）に20代向けの記事LP全文を掲載し、単独版は`/career-20s/`に残しています。3社の求人数表示は「業界求人多数」に統一し、各社への相談・公式サイト・ロゴのリンクはA8経由です。目次・比較セクションへの移動や記事ナビゲーション、公的データの出典リンクは用途に応じて保持しています。`/release.json`で公開版を確認できます。
 
-## ページ
+## 記事の追加（2027-01-01から）
 
-- `/`：転職エージェント3社比較
-- `/articles/`：記事一覧
-- `/career-20s/`：20代のキャリアの悩み
-- `/consulting-no-experience/`：未経験コンサル転職
-- `/case-interview-support/`：ケース面接対策
-- `/choose-career-agent/`：相談先の選び方
-- `/consulting-salary-career/`：年収と仕事内容
-- `/first-agent-consultation/`：初回面談の不安と準備
-- `/ai-consulting-career/`：AI時代のコンサル転職
+- `content/<slug>.html`：記事の原稿。先頭のJSONに題名・要点・FAQ・出典、`<!--body-->`のあとに本文
+- `content/catalog.json`：テーマ別の記事一覧。新しい記事はここに1行足す
+- `python3 tools/build.py`：記事ページ、`/articles/`の目次、全下層ページのメニュー、サイトマップをまとめて作り直す
+
+`dist`だけが公開されます。`content`と`tools`は公開されません。古い記事は`dist/<slug>/index.html`を直接直します。
 
 ## 更新時の注意
 

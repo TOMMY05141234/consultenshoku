@@ -81,3 +81,10 @@ footer{background:#f4f5f7;padding:28px 0 100px}footer .n p{margin:0 0 10px}foote
 .al{list-style:none;margin:0 0 26px;padding:0;border-top:1px solid var(--line)}.al li{border-bottom:1px solid var(--line)}.al a{display:block;position:relative;padding:13px 30px 13px 2px;color:var(--sub);font-size:15px;line-height:1.6;text-decoration:none}.al a b{display:block;color:var(--ink,#1c2430);font-size:17px}.al a:after{content:"";position:absolute;right:8px;top:50%;width:8px;height:8px;margin-top:-5px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}.al a:hover b,.al a:focus-visible b{text-decoration:underline}@media(min-width:700px){.al{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
 
 .fm li a{display:grid;place-items:center;width:100%;height:100%;color:var(--deep);text-underline-offset:3px}
+
+/* テーマのメニューと、記事ページ共通 */
+.gn{border-block:1px solid var(--line);background:#fff}.gn div{max-width:900px;margin:0 auto;padding:0 12px;display:flex;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.gn div::-webkit-scrollbar{display:none}.gn a{flex:none;padding:10px 9px;font-size:14px;line-height:1.6;color:var(--deep);text-decoration:none}.gn a:hover{text-decoration:underline}
+.upd{font-size:13px;color:var(--sub);margin:0 0 6px!important}
+.ar .cs th:first-child{width:38%}.ar .cs td strong{font-size:16px}.ar .cs td{font-size:15px}.ar .cs thead th{width:auto}.ar .fv .hero>img{max-width:230px;max-height:230px;object-fit:contain}.ar .pts b{font-size:17px;word-break:keep-all}.ar .cs td{word-break:auto-phrase}
+.ar .ex{margin:0 0 22px;display:grid;gap:12px}.ar .ex p{margin:0;border-radius:8px;padding:14px 16px;font-size:16px;line-height:1.8}.ar .ex b{display:block;font-size:14px}.ar .ex .o{background:#f4f5f7;color:var(--sub)}.ar .ex .a{background:#fff8df}
+.ar .fv{overflow-wrap:anywhere}[id]{scroll-margin-top:8px}

@@ -5,7 +5,7 @@
 """
 import json,re,html,pathlib,datetime
 R=pathlib.Path(__file__).resolve().parent.parent; D=R/'dist'; C=R/'content'
-BASE='https://consultenshoku.mikeikendojo.com'; SITE='CONSULT CAREER NOTE'; CSSV='0101c'
+BASE='https://consultenshoku.mikeikendojo.com'; SITE='CONSULT CAREER NOTE'; CSSV='0101d'
 A8={'myvision':('4B3G6L+2CJLGA+5B0Y+63OYA','www10'),'axis':('4BC8N2+7NNV9M+4G96+60H7M','www19'),'assign':('4BC8N2+7Q1LOQ+49JS+C33KY','www12')}
 def link(k,label,cls='btn',small=''):
     s=f'<small>{small}</small>' if small else ''

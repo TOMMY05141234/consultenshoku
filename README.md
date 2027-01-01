@@ -22,7 +22,7 @@ Pagesを新規に使う場合は、PagesプロジェクトでFramework=None、Bu
 
 - `content/<slug>.html`：記事の原稿。先頭のJSONに題名・要点・FAQ・出典、`<!--body-->`のあとに本文
 - `content/catalog.json`：テーマ別の記事一覧。新しい記事はここに1行足す
-- `python3 tools/build.py`：記事ページ、`/articles/`の目次、全下層ページのメニュー、サイトマップをまとめて作り直す
+- `python3 tools/build.py`：記事ページ、`/articles/`の目次、全下層ページのメニュー、各記事の目次、サイトマップをまとめて作り直す。最後に、Google広告のタグ（`/tracking.js`）とA8の計測画像が全ページにあるかを調べ、足りなければ止まる
 
 `dist`だけが公開されます。`content`と`tools`は公開されません。古い記事は`dist/<slug>/index.html`を直接直します。
 

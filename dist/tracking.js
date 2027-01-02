@@ -12,10 +12,10 @@
   // A8リンクの a8mat 先頭部分で広告主を判別し、Google広告のクリックコンバージョンを送る。
   // MyVisionは、トップのリンク（2CJQ2Y）と下層ページのリンク（2CJLGA）で番号が違うため、どちらも同じ「MyVision」に割り当てている。
   var CONVERSIONS = [
-    { match: "2CJQ2Y", sendTo: "AW-18146496318/8u1ZCLrp7LwdEL6e9sxD" }, // MyVision（トップ）
-    { match: "2CJLGA", sendTo: "AW-18146496318/8u1ZCLrp7LwdEL6e9sxD" }, // MyVision（下層ページ）
-    { match: "7Q1LOQ", sendTo: "AW-18146496318/I0C_CL3p7LwdEL6e9sxD" }, // ASSIGN
-    { match: "7NNV9M", sendTo: "AW-18146496318/cn4YCLjq7LwdEL6e9sxD" }  // AXIS
+    { match: "2CJQ2Y", name: "MyVision", sendTo: "AW-18146496318/8u1ZCLrp7LwdEL6e9sxD" }, // MyVision（トップ）
+    { match: "2CJLGA", name: "MyVision", sendTo: "AW-18146496318/8u1ZCLrp7LwdEL6e9sxD" }, // MyVision（下層ページ）
+    { match: "7Q1LOQ", name: "ASSIGN", sendTo: "AW-18146496318/I0C_CL3p7LwdEL6e9sxD" }, // ASSIGN
+    { match: "7NNV9M", name: "AXIS", sendTo: "AW-18146496318/cn4YCLjq7LwdEL6e9sxD" }  // AXIS
   ];
 
   window.dataLayer = window.dataLayer || [];
@@ -47,6 +47,9 @@
     for (var i = 0; i < CONVERSIONS.length; i++) {
       if (a.href.indexOf(CONVERSIONS[i].match) > -1) {
         gtag("event", "conversion", { send_to: CONVERSIONS[i].sendTo });
+        // GA4用：どの記事の、どの場所から、どの会社のリンクが押されたか（トップページと同じ名前）
+        var sec = a.closest("section"), pos = (sec && (sec.id || sec.className)) || "other";
+        gtag("event", "affiliate_click", { advertiser: CONVERSIONS[i].name, cta_position: pos, link_text: (a.textContent || "img").trim().slice(0, 30) });
         break;
       }
     }

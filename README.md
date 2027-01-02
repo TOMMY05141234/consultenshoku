@@ -33,3 +33,7 @@ Pagesを新規に使う場合は、PagesプロジェクトでFramework=None、Bu
 おすすめ記事は、このブラウザ内の閲覧記事・選択テーマで並び替えます。履歴はサーバーに送信せず、読者がリセットできます。数字の出典は本文および`dist/evidence-sources.json`に記載しています。
 
 会社ロゴは公式サイトの画像を使用し、写真は生成したイメージ画像です。
+
+## GA4
+
+`python3 tools/set_ga4.py G-XXXXXXXXXX` で、トップと全下層ページに測定IDが入ります。A8リンクのクリックは `affiliate_click`（advertiser、cta_position、link_text）としてGA4にも送られます。

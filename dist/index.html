@@ -10,15 +10,15 @@ gtag('config','AW-18146496318');
 // 各社リンクのクリックをGoogle広告のコンバージョンとして計測
 (function(){
   var map=[
-    ['2CJQ2Y','AW-18146496318/8u1ZCLrp7LwdEL6e9sxD'],
-    ['7Q1LOQ','AW-18146496318/I0C_CL3p7LwdEL6e9sxD'],
-    ['7NNV9M','AW-18146496318/cn4YCLjq7LwdEL6e9sxD']
+    ['2CJQ2Y','AW-18146496318/8u1ZCLrp7LwdEL6e9sxD','MyVision'],
+    ['7Q1LOQ','AW-18146496318/I0C_CL3p7LwdEL6e9sxD','ASSIGN'],
+    ['7NNV9M','AW-18146496318/cn4YCLjq7LwdEL6e9sxD','AXIS']
   ];
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href*="px.a8.net"]');
     if(!a)return;
     for(var i=0;i<map.length;i++){
-      if(a.href.indexOf(map[i][0])>-1){gtag('event','conversion',{'send_to':map[i][1]});var sec=a.closest('section'),pos=(sec&&(sec.id||sec.className))||'other';gtag('event','affiliate_click',{advertiser:map[i][0],cta_position:pos,link_text:(a.textContent||'img').trim().slice(0,30)});break;}
+      if(a.href.indexOf(map[i][0])>-1){gtag('event','conversion',{'send_to':map[i][1]});var sec=a.closest('section'),pos=(sec&&(sec.id||sec.className))||'other';gtag('event','affiliate_click',{advertiser:map[i][2],cta_position:pos,link_text:(a.textContent||'img').trim().slice(0,30)});break;}
     }
   },true);
 })();

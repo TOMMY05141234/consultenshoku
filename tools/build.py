@@ -38,6 +38,9 @@ def check_tags(slugs):
     for k,(mat,_) in A8.items():
         if f'match: "{mat.split("+")[1]}"' not in js: ng.append(f'tracking.js: {k} の成果送信がない')
     if 'AW-' not in (D/'index.html').read_text(encoding='utf-8'): ng.append('トップ: Google広告のタグがない')
+    # GA4は tools/set_ga4.py で、トップと tracking.js の両方に同じIDを入れる
+    sub=re.search(r'ga4Id:\s*"([^"]*)"',js)[1]; home=re.search(r"gtag\('config','(G-[A-Z0-9]+)'\)",(D/'index.html').read_text(encoding='utf-8'))
+    if sub!=(home[1] if home else ''): ng.append('GA4: トップと下層ページで測定IDが違う（tools/set_ga4.py で入れ直す）')
     for g in slugs:
         s=(D/g/'index.html').read_text(encoding='utf-8')
         if '<script src="/tracking.js" defer></script>' not in s: ng.append(f'{g}: Google広告のタグ（tracking.js）がない')
